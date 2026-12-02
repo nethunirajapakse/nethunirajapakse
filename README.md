@@ -28,7 +28,7 @@
 
 ## About Me
 
-IT graduate at the **University of Moratuwa**, equal parts engineer and tinkerer. I spend my days building full-stack systems and going down rabbit holes in LLMs and RAG pipelines.
+IT graduate at the **University of Moratuwa**, equal parts engineer and tinkerer. I spend my days building full-stack systems and going down rabbit holes in ML and AI applications.
 
 ## Tech Stack
 
